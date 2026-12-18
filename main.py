@@ -5,8 +5,8 @@ import os
 
 ENTRY = (
     "Dear Management, I resign effective immediately: "
-    "'just a checkup' was fraud, and I shall not emerge "
-    "from under the bed to discuss it."
+    "'just a checkup' was needle-filled fraud, so consider this notice "
+    "served from under the bed."
 )
 
 
